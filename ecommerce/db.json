@@ -1,0 +1,9 @@
+{
+  "users": [],
+  "products": [
+    {"id": "p1", "name": "Starter Tee", "price": 19.99, "image": "", "description": "Soft cotton t-shirt."},
+    {"id": "p2", "name": "Hoodie", "price": 39.99, "image": "", "description": "Cozy hoodie for chilly days."},
+    {"id": "p3", "name": "Cap", "price": 14.99, "image": "", "description": "Adjustable cap with logo."}
+  ],
+  "orders": []
+}

@@ -1,0 +1,114 @@
+.app-container {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  min-height: 100vh;
+  background: #f3f4f6;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #1f2937;
+  color: white;
+}
+
+.app-header h1 {
+  margin: 0;
+}
+
+.app-header nav a,
+.app-header nav button {
+  margin-left: 1rem;
+  color: white;
+  text-decoration: none;
+  background: transparent;
+  border: 1px solid #4b5563;
+  padding: 0.25rem 0.75rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.app-header nav button:hover,
+.app-header nav a:hover {
+  background: #4b5563;
+}
+
+.nav-user {
+  margin-right: 1rem;
+}
+
+.app-main {
+  padding: 2rem;
+}
+
+.card {
+  background: white;
+  max-width: 500px;
+  margin: 0 auto 1.5rem auto;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.form label {
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+.form input,
+.form select {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.25rem;
+  border-radius: 4px;
+  border: 1px solid #d1d5db;
+}
+
+.form button {
+  margin-top: 0.75rem;
+  padding: 0.5rem 1rem;
+}
+
+.error {
+  color: #b91c1c;
+}
+
+.success {
+  color: #15803d;
+}
+
+.dashboard {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.form-inline {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.form-inline input {
+  flex: 1 1 150px;
+}
+
+.books-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.books-table th,
+.books-table td {
+  border: 1px solid #e5e7eb;
+  padding: 0.5rem;
+  text-align: left;
+}
+
+.books-table th {
+  background: #f9fafb;
+}
+
+.books-table button {
+  padding: 0.25rem 0.75rem;
+}

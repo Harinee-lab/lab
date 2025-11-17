@@ -1,0 +1,11 @@
+{
+  "name": "ecommerce-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "serve -l 5173 -s ."
+  },
+  "dependencies": {
+    "serve": "^14.2.3"
+  }
+}
